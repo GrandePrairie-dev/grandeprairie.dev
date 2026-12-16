@@ -30,7 +30,7 @@
           "level": "Bronze Paw"
         }
       ],
-      "check": "2026 Bronze Paw is taken from your old sponsor page (it is not in the list you sent). Is that right?"
+      "check": "Should Rotary Club of Grande Prairie Sunrise be listed as a Bronze Paw sponsor for 2026?"
     },
     {
       "name": "Bailly’s Transload Ltd.",
@@ -54,7 +54,7 @@
           "level": "Puppy Heart"
         }
       ],
-      "check": "Duc’s Delivery (Puppy Heart) and Calvin White (Puppy Tail) were listed without a year. Are they 2026?"
+      "check": "Which year should we show for Duc’s Delivery (Puppy Heart) and Calvin White (Puppy Tail)?"
     },
     {
       "name": "Calvin White",
@@ -111,7 +111,7 @@
         {
           "name": "Pattison",
           "role": "Dinner sponsor",
-          "check": "Pattison is on your dinner thank-you board but not in the list you sent. Keep them, and as which kind of sponsor?"
+          "check": "Pattison appears on the dinner thank-you board. Should we include them for 2026, and if so, in what role?"
         }
       ],
       "donors": [

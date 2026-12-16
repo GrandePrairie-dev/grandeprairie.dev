@@ -27,6 +27,15 @@ const problems = [];
 for (const file of sources) {
   const raw = await readFile(file, "utf8");
   const body = text(raw);
+  if (file === "partner-up/index.html") {
+    const first = raw.match(/<li class="slide is-current"[^>]*data-caption="([^"]+)"/)?.[1];
+    const caption = raw.match(/<p class="show-caption"[^>]*>([^<]+)<\/p>/)?.[1];
+    if (!first || first !== caption) problems.push("The initial hero caption must match the first photo.");
+    // Some review targets are generated and disappear when their questions are resolved.
+    for (const [, id] of raw.matchAll(/href="#([^"]+)"/g)) {
+      if (!raw.includes(' id="' + id + '"')) problems.push("Missing section for #" + id);
+    }
+  }
   for (const rule of rules) {
     for (const m of (rule.raw ? raw : body).matchAll(rule.re)) problems.push(`${file}: ${rule.name}: "${m[0]}"`);
   }

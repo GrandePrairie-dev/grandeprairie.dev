@@ -46,7 +46,6 @@ export function startHeroSlideshow(): void {
 
   const setPaused = (value: boolean) => {
     paused = value;
-    show.classList.toggle("is-paused", value);
     toggle.dataset.state = value ? "paused" : "playing";
     toggle.setAttribute("aria-label", value ? "Play slideshow" : "Pause slideshow");
     // WAI-ARIA carousel pattern: captions are announced only when the photos are not rotating.
@@ -67,10 +66,11 @@ export function startHeroSlideshow(): void {
   // Reduced motion: the first photo stays; the dots still switch photos, without animation.
   if (still) return;
 
-  show.addEventListener("pointerenter", event => {
+  // A pointer resting over the photo or headline should not stall the slideshow.
+  controls.addEventListener("pointerenter", event => {
     if (event.pointerType === "mouse") { hovered = true; schedule(); }
   });
-  show.addEventListener("pointerleave", () => { hovered = false; schedule(); });
+  controls.addEventListener("pointerleave", () => { hovered = false; schedule(); });
   // Focus on the slideshow's own controls (a tapped or keyboard-pressed Play) is not a hold;
   // only focus on the headline's links and buttons holds the current photo.
   show.addEventListener("focusin", event => {
@@ -91,7 +91,6 @@ export function startHeroSlideshow(): void {
   }
 
   toggle.hidden = false;
-  show.classList.add("is-live");
   caption.setAttribute("aria-live", "off");
   schedule();
 }

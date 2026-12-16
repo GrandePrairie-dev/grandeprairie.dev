@@ -77,7 +77,8 @@ export function render(data) {
     const people = new Set([...supper.sponsors, ...supper.donors].map(entry => key(nameOf(entry))));
     const lead = supper.sponsors.filter(sponsor => /presenting|event sponsor/i.test(sponsor.role));
     const others = supper.sponsors.filter(sponsor => !lead.includes(sponsor));
-    out.push(`<details name="suppers" class="supper"${index === 0 ? " open" : ""}>`);
+    // Keep earlier years open so expanding another year never removes content above the pointer.
+    out.push(`<details class="supper"${index === 0 ? " open" : ""}>`);
     out.push(`  <summary><span class="supper-year">${supper.year}</span><span class="supper-title">${escape(supper.title)}</span><span class="supper-count">${people.size} supporters</span></summary>`);
     out.push(`  <div>`);
     if (supper.sponsors.length) {
@@ -110,7 +111,7 @@ export function render(data) {
 
   out.push(`<a class="textlink" href="#sponsor">Become a sponsor</a>`);
   if (checks.length) {
-    out.push(`<div class="thanks-note"><p><strong>Note for review:</strong> spellings were checked against each business’s own listing. A few questions remain:</p>`);
+    out.push(`<div class="thanks-note" id="sponsor-questions"><p><strong>Please confirm these sponsor details</strong></p>`);
     out.push(`<ul>${checks.map(check => `<li>${escape(check)}</li>`).join("")}</ul></div>`);
   }
   out.push(END);
