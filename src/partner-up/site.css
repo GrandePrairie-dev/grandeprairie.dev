@@ -369,6 +369,35 @@ footer.wrap { display: grid; grid-template-columns: minmax(0, 1.3fr) auto minmax
 }
 .levels-lede { max-width: 60ch; margin: -.5rem 0 1.6rem; }
 
+/* Sponsors and supporters: one accordion per annual dinner, generated from partner-up/sponsors.json
+   (scripts/partner-up-supporters.mjs). Newest dinner open; older ones collapsed so 30-plus names a
+   year never become a wall of text. */
+.thanks .thanks-lede { margin: -.4rem 0 1.2rem; }
+.suppers { margin-bottom: 1.8rem; border-top: 1px solid var(--line); }
+.supper > summary { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: baseline; column-gap: 1rem; padding-block: 1.1rem; }
+.supper-year { font-family: "DM Serif Text", "Partner Serif Fallback", Georgia, serif; font-weight: 400; font-size: 1.6rem; line-height: 1; color: var(--red); }
+.supper-title { font-size: 1.15rem; }
+.supper-count { font-size: .85rem; font-weight: 600; color: var(--muted); white-space: nowrap; }
+.supper > div { padding: .2rem 0 1.6rem; }
+.thanks .supper .thanks-presenting { margin-bottom: 1rem; grid-template-columns: minmax(0, 1fr); }
+/* The lead sponsor is a full-width band: logo beside the name, so the navy never sits empty. */
+.supper .thanks-presenting li:has(img) { grid-template-columns: auto minmax(0, 1fr); column-gap: 1.25rem; align-items: center; }
+.supper .thanks-presenting li:has(img) img { grid-row: span 2; margin-bottom: 0; }
+.supper .thanks-presenting li:has(img) .supporter-role { margin-top: 0; }
+.thanks-presenting li { display: grid; gap: .3rem; align-content: start; }
+.thanks-presenting img { height: 4rem; width: auto; max-width: 100%; object-fit: contain; justify-self: start; margin-bottom: .6rem; padding: .4rem .6rem; background: white; border-radius: var(--radius-sm); }
+.thanks-sponsors li { flex-direction: column; align-items: flex-start; gap: .2rem; }
+.thanks-sponsors .supporter-role { margin-top: 0; font-size: .75rem; }
+.thanks .thanks-subheading { margin: 1.4rem 0 .6rem; font-size: .85rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.repeat { display: inline-block; margin-left: .35rem; padding: 0 .45rem; border-radius: var(--radius-pill); background: var(--blush); color: var(--red); font-size: .72rem; font-weight: 700; line-height: 1.6; vertical-align: .1em; white-space: nowrap; }
+.thanks > .wrap > .textlink { font-weight: 700; }
+.thanks .thanks-note ul { margin: .4rem 0 0; padding-left: 1.2rem; list-style: disc; }
+@media (max-width: 700px) {
+  .supper > summary { grid-template-columns: auto minmax(0, 1fr) auto; row-gap: .2rem; }
+  .supper-count { grid-column: 2; grid-row: 2; }
+  .supper > summary::after { grid-column: 3; grid-row: 1; }
+}
+
 /* Hero: background slideshow (hero option D, chosen 2026-12-06).
    Like a Wix slideshow strip: each slide is a full-bleed background image with a focal point,
    under a colour overlay. Unlike most Wix slideshows, the headline and buttons stay put and only
