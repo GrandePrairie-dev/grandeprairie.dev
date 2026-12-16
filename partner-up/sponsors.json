@@ -1,0 +1,243 @@
+{
+  "_readme": [
+    "Sponsors and auction donors for the Partner Up Foundation page, from the foundation's own list (Cathy Botten, December 2026).",
+    "Edit this file, then run: node scripts/partner-up-supporters.mjs  (rewrites the #supporters section of partner-up/index.html).",
+    "npm run build fails if partner-up/index.html is out of step with this file.",
+    "Everyone listed signed a sponsor/donor release that includes visibility, so individuals are named.",
+    "A 'check' is a question still open with the foundation; open checks are listed in the section's review note. Delete the check once it is answered.",
+    "logo is a path under public/ (served at /partner-up/sponsors/...). Use only logos the foundation or sponsor supplies. url stays null unless they supply one.",
+    "Spellings were checked against each business's own listings (December 2026): Bailly’s Transload, Northern Metalic, Ritual Hair Studio, Carmen’s Tea, B3 Practice & Supports, The Bed Shoppe, Shepherd’s Fold. Jason Glass is the chuckwagon driver (Glass Wagon Racing on the dinner thank-you board)."
+  ],
+  "annualSponsors": [
+    {
+      "name": "Rotary Club of Grande Prairie Sunrise",
+      "logo": "/partner-up/sponsors/rotary-gp-sunrise.webp",
+      "logoSize": [
+        480,
+        98
+      ],
+      "years": [
+        {
+          "year": 2024,
+          "level": "Bronze sponsor"
+        },
+        {
+          "year": 2025,
+          "level": "Bronze Paw"
+        },
+        {
+          "year": 2026,
+          "level": "Bronze Paw"
+        }
+      ],
+      "check": "2026 Bronze Paw is taken from your old sponsor page (it is not in the list you sent). Is that right?"
+    },
+    {
+      "name": "Bailly’s Transload Ltd.",
+      "logo": "/partner-up/sponsors/baillys.webp",
+      "logoSize": [
+        238,
+        240
+      ],
+      "years": [
+        {
+          "year": 2024,
+          "level": "Silver sponsor"
+        }
+      ]
+    },
+    {
+      "name": "Duc’s Delivery",
+      "years": [
+        {
+          "year": 2026,
+          "level": "Puppy Heart"
+        }
+      ],
+      "check": "Duc’s Delivery (Puppy Heart) and Calvin White (Puppy Tail) were listed without a year. Are they 2026?"
+    },
+    {
+      "name": "Calvin White",
+      "years": [
+        {
+          "year": 2026,
+          "level": "Puppy Tail"
+        }
+      ]
+    }
+  ],
+  "suppers": [
+    {
+      "year": 2026,
+      "title": "Sherlock Bones: The Case of the Pupnapped Service Dog",
+      "sponsors": [
+        {
+          "name": "Woody Creek Homes",
+          "role": "Event sponsor",
+          "logo": "/partner-up/sponsors/woody-creek-homes.webp",
+          "logoSize": [
+            325,
+            240
+          ]
+        },
+        {
+          "name": "Reward Oilfield Services Ltd.",
+          "role": "Mystery game sponsor"
+        },
+        {
+          "name": "Daniel Cram, Realtor",
+          "role": "Wine sponsor"
+        },
+        {
+          "name": "Value Drug Mart Grande Prairie",
+          "role": "Table sponsor"
+        },
+        {
+          "name": "B3 Practice & Supports Inc.",
+          "role": "Table sponsor"
+        },
+        {
+          "name": "Ember Steakhouse",
+          "role": "Table sponsor"
+        },
+        {
+          "name": "The Bed Shoppe",
+          "role": "Table sponsor"
+        },
+        {
+          "name": "City of Grande Prairie",
+          "role": "Table sponsor"
+        },
+        {
+          "name": "Pattison",
+          "role": "Dinner sponsor",
+          "check": "Pattison is on your dinner thank-you board but not in the list you sent. Keep them, and as which kind of sponsor?"
+        }
+      ],
+      "donors": [
+        "Trio of Hearts Custom Sewing & Design",
+        "Sarah Watchorn",
+        "Top Hat Appliance",
+        "Rooted Heart Yoga",
+        "DNA Woodworks",
+        "Amazing Escapes",
+        "Carmen’s Tea",
+        "Heritage 77 Design Co.",
+        "Erica Jorgensen",
+        "Kristy Wilkinson",
+        "Ritual Hair Studio",
+        "Becky McKay",
+        "Shelly and Mark Moracle",
+        "Grazing Boards by Andrea",
+        "Owlstone Bakery",
+        "Beaverlodge Butcher Shop",
+        "City of Grande Prairie",
+        "Teresa Boudreault",
+        "Project Halo",
+        "Cathy Botten",
+        "Peace Country Hot Tubs",
+        "Glenn Theisen",
+        "Partners Naturally",
+        "Orangetheory Fitness",
+        "Midwest on Main",
+        "Fashioned on Purpose",
+        "Roxanne Mizzaro",
+        "Maddy Mizzaro",
+        "Cross Country Canada Sales and Rentals",
+        "Jason Glass (Glass Wagon Racing)",
+        "Peace Draft Horse Club",
+        "Wild Horse Casino",
+        "Fabricland",
+        "Sportswear Plus",
+        "Northern Metalic"
+      ]
+    },
+    {
+      "year": 2025,
+      "title": "Bone Appetit & Brain Busters",
+      "sponsors": [
+        {
+          "name": "Woody Creek Homes",
+          "role": "Presenting sponsor",
+          "logo": "/partner-up/sponsors/woody-creek-homes.webp",
+          "logoSize": [
+            325,
+            240
+          ]
+        },
+        {
+          "name": "Reward Oilfield Services Ltd.",
+          "role": "Table sponsor"
+        },
+        {
+          "name": "Joann Clarke",
+          "role": "Supporting sponsor"
+        },
+        {
+          "name": "Carmen’s Custom Painting",
+          "role": "Supporting sponsor"
+        }
+      ],
+      "donors": [
+        "Midwest Furniture Rentals",
+        "Safeway Northside",
+        "Geri Boudreault",
+        "Time Stood Still",
+        "Cross Country Canada Sales and Rentals",
+        "Teresa Boudreault",
+        "Shepherd’s Fold",
+        "Sportswear Plus",
+        "Around the Block",
+        "Trio of Hearts Custom Sewing & Design",
+        "Shelly Moracle",
+        "Richard International Safety Consulting",
+        "Carmen’s Custom Painting",
+        "Glenn Theisen",
+        "Grande Prairie Animal Hospital",
+        "Wilkinson Family",
+        "Cathy Botten",
+        "Maddy Mizzaro",
+        "Dominic Michaud",
+        "Clint Osborne",
+        "Jason Glass",
+        "Marilyn Grubb (Chirpadee Images)",
+        "Partners Naturally",
+        "Prairie Signs"
+      ]
+    },
+    {
+      "year": 2024,
+      "title": "Pups in the Pub",
+      "sponsors": [],
+      "donors": [
+        "Trio of Hearts Custom Sewing & Design",
+        "Saje",
+        "Lang Locks",
+        "Pink Door Floral",
+        "The Gift Box",
+        "Cindy Olfert",
+        "Sportswear Plus",
+        "Primitive Lane",
+        "Sharon and Don Peterson",
+        "Wise Eyes",
+        "Sherie Chomyk",
+        "Glenn Theisen",
+        "Cedar CPA",
+        "Teresa Boudreault",
+        "Rustic Woods",
+        "Alberta College of Massage",
+        "Geri Boudreault",
+        "Cutbank Carving",
+        "Ritual Hair Studio",
+        "Danny Baltussen",
+        "Hallmark Store in Prairie Mall",
+        "Roxanne Mizzaro",
+        "Maddy Mizzaro",
+        "Cathy Botten",
+        "Clint Osborne",
+        "Orbit Hydraulics",
+        "Around the Block"
+      ]
+    }
+  ]
+}

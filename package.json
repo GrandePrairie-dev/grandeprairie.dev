@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && node scripts/postbuild-seo.mjs",
+    "build": "node scripts/partner-up-supporters.mjs --check && tsc -b && vite build && node scripts/postbuild-seo.mjs",
     "preview": "vite preview",
+    "partner-up:supporters": "node scripts/partner-up-supporters.mjs",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "typecheck": "tsc --noEmit",
     "pages:dev": "wrangler pages dev dist --compatibility-date=2024-12-01 --persist-to .wrangler/state",

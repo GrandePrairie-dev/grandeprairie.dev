@@ -34,7 +34,8 @@ interface FoundationContent {
   cheque?: { payee: string; mailingAddress: string };
   signupUrl?: string; // Foundation-owned subscription form
   bottleDrive?: { instructions: string; detailsUrl: string };
-  // Sponsors are listed statically in #supporters (the Paw sponsor wall), so there is no slot here.
+  // Sponsors live in partner-up/sponsors.json and are built into #supporters as static HTML by
+  // scripts/partner-up-supporters.mjs, so there is no slot here.
 }
 
 function element<K extends keyof HTMLElementTagNameMap>(tag: K, text?: string, className?: string) {

@@ -6,7 +6,7 @@ import { readFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
 import process from "node:process";
 
-const sources = ["partner-up/index.html", "partner-up/approved-content.json", "src/partner-up/content.ts", "src/partner-up/giving.tsx"];
+const sources = ["partner-up/index.html", "partner-up/approved-content.json", "partner-up/sponsors.json", "src/partner-up/content.ts", "src/partner-up/giving.tsx"];
 if (process.argv[2]) sources.push(process.argv[2]);
 
 // Visible text only: drop scripts, styles, tags and data URIs before matching words.
